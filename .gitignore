@@ -1,0 +1,17 @@
+# Secrets and settings
+config.json
+credentials.json
+token*.json
+shopify_api_credentials.json
+portal_env.json
+# Runtime data (customer details)
+unfulfilled_*.json
+window_api_*.json
+tracking_api_*.json
+orders.json
+wiio_orders_categorized.json
+portal/*.json
+cf-pages/
+__pycache__/
+*.pyc
+.venv/

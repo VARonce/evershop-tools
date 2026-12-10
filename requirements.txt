@@ -1,0 +1,6 @@
+playwright
+google-api-python-client
+google-auth
+google-auth-oauthlib
+xlrd
+requests
